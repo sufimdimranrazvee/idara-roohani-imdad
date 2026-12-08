@@ -1,0 +1,11 @@
+# Not part of the public website: the local dashboard (with drafts and backups),
+# app settings, the dashboard launcher, the one-file phone copy and original pictures.
+admin/
+.claude/
+Open Dashboard.cmd
+phone-preview.html
+images/source/
+
+# Windows clutter
+Thumbs.db
+desktop.ini
